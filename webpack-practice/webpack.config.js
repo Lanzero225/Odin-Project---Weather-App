@@ -9,6 +9,8 @@ module.exports = {
     filename: "main.js",
     path: path.resolve(__dirname, "dist"),
     clean: true,
+    publicPath: "/Odin-Project---To-Do-List-NodeJS-/"
+
   },
   devtool: "eval-source-map",
   devServer: {

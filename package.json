@@ -1,5 +1,11 @@
 {
   "devDependencies": {
     "gh-pages": "^6.3.0"
+  },
+  "scripts": {
+        "build": "webpack",
+
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist -r https://lanzero225.github.io/Odin-Project---To-Do-List-NodeJS-"
   }
 }
