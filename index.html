@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/Odin-Project---To-Do-List-NodeJS-/dd86d0952df0cd6695a9.js" defer></script>
+
+    <title>Document</title>
+
+<script defer src="/Odin-Project---To-Do-List-NodeJS-/main.js"></script></head>
+<body>
+    <div id="content">
+        <div id="left-container">
+            <!--Sidebar-->
+            <div class="sidebar">
+                <h2>To-Do App!</h2>
+                <ul class="nav-links" style="list-style-type:none;">
+                    <li>
+                        <button id = 'openDashboard'>Dashboard</button>
+                    </li>
+                    <li>
+                        <button id = 'openProjectModal'>New Project</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div id="center-container">
+            <div class = "content-area">
+
+            
+            </div>
+            
+        </div>
+        <div id="right-container">
+            <div class = "content-area">
+
+            
+            </div>
+            
+        </div>
+
+        <div id="projectModal" class="modal">
+            <div class="modal-content">
+                <span class="close" id="closeProjectModal">&times;</span>
+                <h2>New Project</h2>
+                <label>Project Name</label>
+                <input type="text" id="projectName" required placeholder="Project Example..." />
+                <label>Project Description</label>
+                <input type="text" id="projectDescription" required placeholder="This is a..." />
+                <label>Deadline</label>
+                <input type="date" required id="projectDeadline" />
+
+                <button type="button" id="submitProjectInput">Submit</button>
+            </div>
+        </div>
+        
+\
+    </div>
+</body>
+</html>
